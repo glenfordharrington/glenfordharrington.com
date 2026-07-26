@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MCC Estimator | Project Atlas</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <h1>MCC Estimator</h1>
+
+    <section>
+        <h2>Project Information</h2>
+
+        <label>
+            Project Name
+            <input type="text" id="projectName">
+        </label>
+
+        <label>
+            Project ID / Estimate Number
+            <input type="text" id="projectId">
+        </label>
+
+        <label>
+            Customer
+            <input type="text" id="customerName">
+        </label>
+    </section>
+
+    <section>
+        <h2>MCC Lineup</h2>
+
+        <button id="addSectionButton">
+            + Add First Section
+        </button>
+
+        <div id="lineup"></div>
+    </section>
+
+    <section>
+        <h2>Estimate Summary</h2>
+
+        <p>Estimated Width: <span id="totalWidth">0</span> inches</p>
+        <p>Estimated Cost: $<span id="totalCost">0</span></p>
+        <p>Estimated Sell Price: $<span id="sellPrice">0</span></p>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+</html>
